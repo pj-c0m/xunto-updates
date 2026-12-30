@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>Xunto</title><item>
-<title>Xunto 0.1.0 RC 45</title>
-<sparkle:version>45</sparkle:version>
+<title>Xunto 0.1.0 RC 46</title>
+<sparkle:version>46</sparkle:version>
 <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-<enclosure url="https://github.com/pj-c0m/xunto-updates/releases/download/v0.1.0-rc.45/Xunto-Switcher-0.1.0-build45-RC-arm64.dmg" sparkle:edSignature="7JwhU3/iRLxKkRof1fbp2mcflvtjkEXhQfGtZgiWX3V+zONl+TVK+bESbRXh9oPj0m8a16P6WYQmM1T5nf7yCw==" length="6140612" type="application/octet-stream"/>
+<enclosure url="https://github.com/pj-c0m/xunto-updates/releases/download/v0.1.0-rc.46/Xunto-Switcher-0.1.0-build46-RC-arm64.dmg" sparkle:edSignature="6KGS4aPCWd5MysEqyqutUgIYdTsaXrYFJNhew846kn7FjyPGP+a5nUE9tKyulw9A21nrHSuE5JrymJJkK5IlAw==" length="6143533" type="application/octet-stream"/>
 </item></channel></rss>
